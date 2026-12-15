@@ -1,0 +1,20 @@
+# SolidWorks Extractor - Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core data science
+numpy>=1.24.0
+pandas>=2.1.0
+
+# Visualization
+plotly>=5.15.0
+kaleido>=0.2.1  # For static image export (optional)
+
+# Office/document handling (optional)
+openpyxl>=3.1.0  # Excel file support
+
+# SolidWorks COM (Windows only - requires SolidWorks installed)
+# pywin32 is included with Windows Python distributions
+# pip install pywin32  # Uncomment if needed
+
+# Development tools
+pytest>=8.0.0  # Testing
